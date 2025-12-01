@@ -1,0 +1,53 @@
+.settings-page {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+
+    &__user-info-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    &__user-info {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+    }
+
+    &__icon {
+        font-size: 24px;
+        line-height: 32px;
+        color: #FFFFFF;
+        background-color: rgba(255, 255, 255, 0.5);
+        padding: 14px;
+        border-radius: 30px;
+
+        &--email {
+            padding: 18px;
+        }
+    }
+
+    &__info-div {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        color: #FFFFFF;
+    }
+
+    &__span {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    &__user-info-span {
+        font-size: 24px;
+        line-height: 32px;
+        font-weight: 700;
+    }
+
+    &__logout {
+        width: 262px;
+        background-color: #67A5EB;
+    }
+}

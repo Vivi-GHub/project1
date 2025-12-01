@@ -1,0 +1,67 @@
+.modal-trailer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(10, 11, 11, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+
+    &__content {
+        position: relative;
+        background-color: #393B3C;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid #FFFFFF80;
+        width: 960px;
+        height: 540px;
+
+        @media (max-width: 1120px) {
+            width: 800px;
+            height: 450px;
+        }
+
+        @media (max-width: 970px) {
+            width: auto;
+            height: 100vh;
+        }
+
+        @media (max-width: 479.98px) {
+            height: auto;
+            width: 100vw;
+        }
+    }
+
+    &__close-btn {
+        position: absolute;
+        top: 0;
+        right: -62px;
+        border: none;
+        z-index: 1000;
+        background-color: #fff;
+        padding: 12px;
+
+
+        @media (max-width: 767.98px) {
+            top: 8px;
+            right: 8px;
+            padding: 4px;
+        }
+    }
+
+    &__close-icon {
+        color: #000000;
+        width: 24px;
+        height: 24px;
+        flex-shrink: 0;
+
+        @media (max-width: 767.98px) {
+            width: 12px;
+            height: 12px;
+        }
+    }
+}

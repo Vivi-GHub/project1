@@ -1,0 +1,31 @@
+.favorites-page {
+    display: flex;
+    flex-direction: column;
+
+    .movies-list {
+        justify-content: start;
+
+        @media (max-width: 797.98px) {
+            flex-direction: row;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            gap: 40px;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+
+            .movies-list__card-wrapper {
+                box-shadow: none;
+                flex: 0 0 auto;
+                display: flex;
+                flex-direction: column;
+            }
+        }
+
+
+    }
+}

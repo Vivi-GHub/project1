@@ -1,0 +1,201 @@
+.search {
+    width: 656px;
+    position: relative;
+
+    &.search--logged-in {
+        width: 592px;
+    }
+
+    @media (max-width: 1260px) {
+        width: 400px;
+    }
+
+    @media (max-width: 1000px) {
+        width: 220px;
+    }
+
+    &__field {
+        width: 100%;
+        font-family: "Play", "Arial", sans-serif;
+        padding: 12px 12px 12px 52px;
+        border: none;
+        border-radius: 8px;
+        background-color: #393b3c;
+        font-size: 18px;
+        line-height: 24px;
+        color: #ffffff;
+
+        &::-webkit-search-cancel-button {
+            -webkit-appearance: none;
+        }
+    }
+
+    &__search-icon {
+        position: absolute;
+        left: 18px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    &__clear {
+        position: absolute;
+        right: 16px;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: transparent;
+        border: none;
+        padding: 0;
+    }
+
+    &__close-icon {
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    &__dropdown {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 559px;
+        height: 476px;
+        padding: 8px;
+        background: #393b3c;
+        border-radius: 8px;
+        z-index: 1000;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+    }
+
+    &__movie-link {
+        display: flex;
+        gap: 16px;
+        padding: 20px 8px;
+        width: 100%;
+
+        img {
+            width: 40px;
+            height: 52px;
+        }
+    }
+
+    &__dropdown-movie-info {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    &__dropdown-movie-details {
+        display: flex;
+        font-size: 14px;
+        line-height: 20px;
+        gap: 12px;
+    }
+
+    &__dropdown-movie-raiting {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        font-weight: 700;
+        color: #ffffff;
+        background-color: #308e21;
+        width: 47px;
+        height: 20px;
+        border-radius: 16px;
+        font-size: 12px;
+        line-height: 16px;
+    }
+
+    &__dropdown-movie-title {
+        font-size: 18px;
+        line-height: 24px;
+        font-weight: 700;
+    }
+
+    &__overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 900;
+        opacity: 1;
+        transition: opacity 0.3s ease;
+    }
+
+    &--mobile-overlay {
+        position: absolute;
+        z-index: 1000;
+        width: 100%;
+        padding: 0 20px;
+        background: transparent;
+
+        .search__field {
+            width: 100%;
+            font-size: 18px;
+            padding: 16px 50px;
+        }
+
+        .search__search-icon {
+            left: 37px;
+            top: 50%;
+        }
+
+        .search__clear {
+            right: 37px;
+            top: 50%;
+        }
+
+        .search__dropdown {
+            position: absolute;
+            top: 72px;
+            left: 0;
+            right: 0;
+            width: auto;
+            height: auto;
+            padding: 16px;
+            border-radius: 8px;
+        }
+
+        .search__list {
+            display: flex;
+            flex-direction: row;
+            overflow-x: auto;
+            gap: 16px;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .search__list-item {
+            flex: 0 0 auto;
+            width: 200px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .search__movie-link {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        img {
+            width: 158px;
+            height: 206px;
+            border-radius: 8px;
+        }
+
+        .search__dropdown-movie-details {
+            flex-wrap: wrap;
+        }
+    }
+}

@@ -1,0 +1,32 @@
+.genres-page {
+    padding: 64px 0 0 0;
+
+    @media (max-width: 767.98px) {
+        padding: 16px 0 0 0;
+    }
+
+    &__heading {
+        color: #ffffff;
+        font-size: 48px;
+        line-height: 56px;
+        margin: 0 0 64px 0;
+
+        @media (max-width: 767.98px) {
+            font-size: 24px;
+            line-height: 32px;
+            margin: 0 0 40px 0;
+        }
+    }
+
+    &__genres-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(290px, max-content));
+        justify-content: center;
+        gap: 64px 40px;
+
+        @media (max-width: 767.98px) {
+            grid-template-columns: none;
+            gap: 24px;
+        }
+    }
+}

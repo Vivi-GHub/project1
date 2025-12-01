@@ -1,0 +1,45 @@
+.genre-card {
+
+    &__wrapper {
+        display: block;
+        width: 290px;
+        height: 304px;
+        box-shadow: 0px 0px 80px 0px rgba(255, 255, 255, 0.33);
+        border-radius: 24px;
+        overflow: hidden;
+        background-color: #0A0B0B;
+        position: relative;
+
+        @media (max-width: 767.98px) {
+            width: 335px;
+        }
+
+        &::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 24px;
+            pointer-events: none;
+        }
+
+        img {
+            width: 290px;
+            height: 220px;
+
+            @media (max-width: 767.98px) {
+                width: 335px;
+            }
+        }
+
+        .genre-card__genre-name {
+            display: block;
+            padding: 22px 22px 30px 22px;
+            color: #ffffff;
+            font-size: 24px;
+            line-height: 32px;
+            font-weight: 700;
+            text-align: center;
+        }
+    }
+}

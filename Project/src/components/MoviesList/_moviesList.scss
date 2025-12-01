@@ -1,0 +1,15 @@
+.movies-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 64px 40px;
+
+    @media (max-width: 1439.98px){
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__card-wrapper {
+        box-shadow: 0px 0px 80px 0px rgba(255, 255, 255, 0.33);
+        border-radius: 16px;
+    }
+}

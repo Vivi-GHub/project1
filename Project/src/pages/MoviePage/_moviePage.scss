@@ -1,0 +1,88 @@
+.movie-page {
+    margin: -9px 0 0 0;
+
+    &__info-block {
+        padding: 40px 0;
+
+        @media(max-width: 797.98px) {
+            padding: 32px 0;
+        }
+    }
+
+    &__heading {
+        font-size: 40px;
+        line-height: 48px;
+        font-weight: 700;
+        color: #ffffff;
+        margin: 0 0 64px 0;
+
+        @media(max-width: 797.98px) {
+            font-size: 24px;
+            line-height: 32px;
+            margin: 0 0 40px 0;
+        }
+    }
+
+    &__info-wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        @media(max-width: 797.98px) {
+            flex-direction: column;
+            gap: 12px;
+        }
+    }
+
+    &__info {
+        display: flex;
+        color: #ffffff;
+        font-size: 18px;
+        line-height: 24px;
+
+        @media(max-width: 797.98px) {
+            flex-direction: column;
+            gap: 4px;
+        }
+    }
+
+    &__label {
+        @media(max-width: 797.98px) {
+            font-size: 14px;
+            line-height: 20px;
+            color: rgba(255, 255, 255, 0.5);
+        }
+    }
+
+    &__dashed {
+        flex-grow: 1;
+        border-bottom: 1px dashed rgba(255, 255, 255, 0.5);
+        margin: 0 8px;
+
+        @media(max-width: 797.98px) {
+            display: none;
+        }
+    }
+
+    &__first-column {
+        display: flex;
+        width: 320px;
+    }
+
+    .random-movie__buttons {
+        @media(max-width: 797.98px) {
+            display: grid;
+            grid-template-columns: 1fr 68px;
+        }
+    }
+
+    .random-movie__poster {
+        height: 260px;
+        width: auto;
+
+        img {
+            width: 100%;
+            height: 100%;
+        }
+    }
+}

@@ -1,0 +1,35 @@
+.footer {
+    padding: 40px 0;
+    display: flex;
+
+    @media (max-width: 767.98px) {
+        padding: 24px 0;
+    }
+
+    &__content {
+        display: flex;
+        gap: 24px;
+        justify-content: flex-end;
+        width: 100%;
+
+        @media (max-width: 767.98px) {
+            justify-content: flex-start;
+        }
+    }
+
+    &__social-link {
+        color: rgba(255, 255, 255, 0.8);
+        width: 36px;
+        height: 36px;
+
+        @media (max-width: 767.98px) {
+            width: 24px;
+            height: 24px;
+        }
+    }
+
+    &__icon {
+        width: 100%;
+        height: 100%;
+    }
+}
